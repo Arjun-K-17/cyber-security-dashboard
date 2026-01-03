@@ -1,0 +1,24 @@
+# ================= FRONTEND =================
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+# ================= BACKEND =================
+backend/target/
+
+# ================= ENV & SECRETS =================
+.env
+*.env
+
+# ================= PKI / SECURITY =================
+*.key
+*.csr
+*.crt
+*.p12
+*.jks
+backend/src/main/resources/pki/**
+
+# ================= OS / TOOLS =================
+.DS_Store
+.idea/
+.vscode/
